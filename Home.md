@@ -1,6 +1,6 @@
 # Teamwork Tools Setup
 
-[A screencast walk-through and explanation of this is available here](https://youtu.be/BANUOQvhobA){:target="_blank"}. 
+<a href="https://youtu.be/BANUOQvhobA" target="_blank">A screencast walk-through and explanation of this is available here</a>. 
 
 Everyone in the group needs 3 accounts:
 - (If you don't already have them) Create free accounts for [GitHub](https://github.com), [Slack](http://itatjcu.slack.com) and [Trello](https://trello.com)
