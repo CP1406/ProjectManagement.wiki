@@ -22,7 +22,7 @@ One person in the group can set up the group resources:
 ## Slack
 *This is where you will communicate with your team.*
 - Click on the + button next to CHANNELS
-- Enter your private group details. Make sure the name is specific as we can't have duplicates (So "cp1406project" is not good, but "cp1406funkyteam" might be.)
+- Enter your private group details with an approved name suggested by the lecturer, e.g. *cp1406-16-2-group03*
 - Invite the members of your team to this group (complete the form field or invite them with the `/invite @user` command).
 
 ## Integrate all 3
