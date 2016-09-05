@@ -21,9 +21,8 @@ One person in the group can set up the group resources:
 
 ## Slack
 *This is where you will communicate with your team.*
-- Click on the + button next to CHANNELS
-- Enter your private group details with an approved name suggested by the lecturer, e.g. *cp1406-16-2-group03*
-- Invite the members of your team to this group (complete the form field or invite them with the `/invite @user` command).
+- You will be added to a Slack channel with your group name, e.g. *cp1406-2016-group03*
+- If needed (group changes? late sign ups?), invite the members of your team to this group with the `/invite @user` command.
 
 ## Integrate all 3
 *By adding these integrations, you can keep all of your communication (and notifications) in one place.  
