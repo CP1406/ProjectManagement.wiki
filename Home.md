@@ -16,8 +16,7 @@ One person in the group can set up the group resources:
 
 ## GitHub
 *This is where you will store and share your code.*
-- Create a public repository in one team member's account (with a good name)
-- Click on Settings (cog icon) > Collaborators (enter password) and then add the other team members as collaborators
+- You will create a shared GitHub repo by invitation from GitHub classroom... Details coming soon.
 
 ## Slack
 *This is where you will communicate with your team.*
