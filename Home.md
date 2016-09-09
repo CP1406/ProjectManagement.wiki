@@ -33,7 +33,9 @@ GitHub commits and Trello updates will be posted as messages in your Slack chann
 - Tick the option boxes to set the activities you want to see messages for in Slack. You can come back here and customise this later if it's too much or too little.
 - Click Save Integration at the bottom.
 
-Now do the same again but for adding a Trello integration with your new project board (you need to be logged into Trello.  
+Now do the same again but for adding a **Trello Alerts** integration with your new project board (you need to be logged into Trello.  
+![Choose Trello Alerts](https://gmkr.io/s/57d249b59ad4b478556a5b6f/0)
+
 You will probably find that ticking everything will be too 'noisy', so try it out and see what works for your team.
 
 Test it out by doing some simple commits in GitHub and adding comments or cards in Trello.
