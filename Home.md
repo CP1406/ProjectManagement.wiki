@@ -1,6 +1,6 @@
 # Teamwork Tools Setup
 
-<a href="https://www.youtube.com/watch?v=8Iv8oFZP95o" target="_blank">A screencast walk-through and explanation of this is available here</a>. 
+<a href="https://www.youtube.com/watch?v=8Iv8oFZP95o" target="_blank">A screencast walk-through and explanation of this is available here</a>, although please note that it's a bit out of date in some respects. Follow these more updated instructions.
 
 Everyone in the group needs 3 accounts:
 - (If you don't already have them) Create free accounts for [GitHub](https://github.com), [Slack](http://itatjcu.slack.com) and [Trello](https://trello.com)
@@ -9,14 +9,18 @@ Everyone in the group needs 3 accounts:
 One person in the group can set up the group resources:
 ## Trello
 *This is where you will keep track of your tasks, who is doing them and their details.*
-- Open the project dev template Trello board: https://trello.com/b/07nYDApo/web-project-dev-template
+- **One person:** Open the project dev template Trello board: https://trello.com/b/07nYDApo/web-project-dev-template
 - Click on Show Menu > More and then **Copy Board** - to your account.
 - Rename the board (your team & project name)
 - In the menu, click **Add Members** and add the other members of your team
 
 ## GitHub
-*This is where you will store and share your code.*
-- You will create a shared GitHub repo by invitation from GitHub classroom... Details coming soon.
+*This is where you will store and share your code.*  
+You will create a shared GitHub repo by invitation from GitHub classroom...  
+- **Each person:** Login to GitHub, then click on the invitation link: https://classroom.github.com/group-assignment-invitations/b7cf35adf94187edcac5979aa67f4a4b 
+- Authorise GitHub classroom to access your account, then you will be shown a page with a list of existing repos with names like "cp1406-2016-team19"...  
+- If your team's repo is there, then click **Join** to join it.
+- If your team's repo is *not* there, then you need to make it with a name that matches that pattern. The other members will then be able to join it.
 
 ## Slack
 *This is where you will communicate with your team.*
