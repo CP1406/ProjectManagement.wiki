@@ -13,6 +13,7 @@ One person in the group can set up the group resources:
 - Click on Show Menu > More and then **Copy Board** - to your account.
 - Rename the board (your team & project name)
 - In the menu, click **Add Members** and add the other members of your team
+- Make sure your Trello board is **Public** so we can see it.
 
 ## GitHub
 *This is where you will store and share your code.*  
