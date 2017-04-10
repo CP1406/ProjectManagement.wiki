@@ -18,7 +18,7 @@ One person in the group can set up the group resources:
 ## GitHub
 *This is where you will store and share your code.*  
 You will create a shared GitHub repo by invitation from GitHub classroom...  
-- **Each person:** Login to GitHub, then click on the invitation link: https://classroom.github.com/group-assignment-invitations/b7cf35adf94187edcac5979aa67f4a4b 
+- **Each person:** Login to GitHub, then click on the invitation link if using GitHub Classroom
 - Authorise GitHub classroom to access your account, then you will be shown a page with a list of existing repos with names like "cp1406-2016-team19"...  
 - If your team's repo is there, then click **Join** to join it.
 - If your team's repo is *not* there, then you need to make it with a name that matches that pattern. The other members will then be able to join it.
