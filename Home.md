@@ -16,17 +16,19 @@ One person in the group can set up the group resources:
 - In the menu, click **Add Members** and add the other members of your team
 - Make sure your Trello board is **Public** so we can see it.
 
+*Note:* [GitHub Projects](https://help.github.com/en/articles/about-project-boards) is an alternative to Trello if you want to make your project management more code-focused and work with *issues*.
+
 ## GitHub
 *This is where you will store and share your code.*  
 You will join a shared GitHub repo by invitation from GitHub classroom...  
-- **Each person:** Login to GitHub, then click on the invitation link if using GitHub Classroom
-- Authorise GitHub classroom to access your account, then you will be shown a page with a list of existing repos with names like "cp3402-2018-team34"...  
+- **Each person:** Login to GitHub, then click on the assignment invitation link you were given (if using GitHub Classroom)
+- Authorise GitHub classroom to access your account, then you will be shown a page with a list of existing repos with names like "cp3402-2019-team34"...  
 - If your team's repo is there, then click **Join** to join it.
 - If your team's repo is *not* there, then you need to make it with a name that matches that pattern. The other members will then be able to join it.
 
 ## Slack
 *This is where you will communicate with your team.*
-- You will be added to a Slack channel with your group name, e.g. *cp3402-2018-group34*
+- You will be added to a Slack channel with your group name, e.g. *cp3402-2019-group34*
 - If needed (group changes? late sign ups?), invite the members of your team to this group with the `/invite @user` command.
 
 ## Integrate all 3
@@ -43,7 +45,7 @@ Login to both GitHub and Trello first...
 You will probably find that ticking everything will be too 'noisy' (too many unhelpful messages in the Slack channel), so try it out and see what works for your team. You can always adjust it.
 
 For GitHub, use the github *slash command* to subscribe to your repo, e.g.   
-`/github subscribe https://github.com/CP3402-2018/cmsa2-cp3402-2018-team00`
+`/github subscribe https://github.com/CP3402-2018/cmsa2-cp3402-2019-team00`
 
 Test it out by doing some simple commits (e.g. add/edit README) in GitHub and adding comments or cards in Trello.  
 Nice!
